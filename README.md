@@ -1,6 +1,3 @@
-<h1 align="center">Sam Laskowski <h1>
-  
-<a href="https://sam-laskowski-website.vercel.app/" target="_blank">Personal Website</a>
 
 <!--
 ## 🚀 What I'm Up To
